@@ -1,0 +1,133 @@
+[14:48:03][PluginLoader][WARNING] Plugins directory not found.
+[14:48:03][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (The system cannot find the file specified)
+[14:48:03][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/web-crawler-config/-/raw/main/test-config-5.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[14:48:03][NATTCore][INFO] Working directory path: C:\Users\pavli\Desktop\web-crawler-main
+[14:48:03][NATTCore][INFO] Start loading of the configuration file ...
+[14:48:04][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/web-crawler-config/-/raw/main/test-config-5.yaml?ref_type=heads)
+[14:48:04][NATTCore][INFO] Configuration loading done
+[14:48:04][NATTCore][INFO] Start building test structure according to the configuration ...
+[14:48:04][NATTCore][INFO] Test structure ...
+[14:48:04][NATTCore][INFO] Test structure building done
+[14:48:04][NATTCore][INFO] Start test executing ...
+[14:48:04][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[14:48:04][NATTCore][INFO] Starts execution on the root keyword  ...
+[14:48:04][TestSuiteKw][INFO] Test case 'Test utb.cz s hloubkou 0' starts executing now
+[14:48:04][MessageBuffer][INFO] Message buffer created for module with name: default
+[14:48:04][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 13000 ms
+[14:48:05][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar https://www.utb.cz/en/ 0 0
+[14:48:05][ProcessManager][INFO] New PID (1760) added to file
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'color;178'
+[14:48:06][WaitUntilKw][INFO] Action triggered from module 'default'
+[14:48:06][NATTContext][INFO] Data has been stored in to the variable 'default-action-msg'. Data value: color;178
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'wp;120'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'preset;96'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'the;95'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'background;91'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'of;79'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'important;78'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'has;74'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'and;71'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'to;70'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'vivid;65'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'px;64'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'gradient;62'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'var;57'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'border;54'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'mdocs;53'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'is;50'
+[14:48:06][WaitUntilKw][INFO] Action was invoked. Elapsed time: 2501 ms
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'cyan;49'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'cookie;46'
+[14:48:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'table;37'
+[14:48:06][MessageBuffer][INFO] Message buffer created for module with name: module-1
+[14:48:06][WebCrawler][INFO] (module-1) Webcrawler is running now. Start URL: https://www.utb.cz/en/
+[14:48:06][ProcessManager][INFO] PID (1760) removed from file
+[14:48:06][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[14:48:07][WebCrawler][INFO] (module-1) Job finished [elapsed time: 0.323 s]
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-1 ] Content: 'the;79'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-2 ] Content: 'of;78'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-3 ] Content: 'and;68'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-4 ] Content: 'to;50'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-5 ] Content: 'for;28'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-6 ] Content: 'cookie;28'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-7 ] Content: 'is;26'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-8 ] Content: 'by;25'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-9 ] Content: 'cookies;21'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-10 ] Content: 'Faculty;20'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-11 ] Content: 'Centre;20'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-12 ] Content: 'user;17'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-13 ] Content: 'in;17'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-14 ] Content: 'used;16'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-15 ] Content: 'TBU;16'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-16 ] Content: 'on;16'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-17 ] Content: 'The;15'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-18 ] Content: 'are;14'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-19 ] Content: 'set;14'
+[14:48:07][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-20 ] Content: 'University;14'
+[14:48:07][AssertEqualsKw][WARNING] Assertion failed. At index 0 value 'color;178' is not equal to 'the;79'. (Comparison rule: ;|#;12)'
+[14:48:07][TestSuiteKw][ERROR] Test suite 'Testování Web crawleru pro hloubku 0' - Test case 'Test utb.cz s hloubkou 0' failed
+[14:48:07][MessageBuffer][INFO] Message buffer cleared
+[14:48:07][TestSuiteKw][INFO] Test case 'Test jlcpcb.com s hloubkou 0' starts executing now
+[14:48:07][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 13000 ms
+[14:48:09][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar https://jlcpcb.com/ 0 0
+[14:48:09][ProcessManager][INFO] New PID (24296) added to file
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'pcb;40'
+[14:48:10][WaitUntilKw][INFO] Action triggered from module 'default'
+[14:48:10][NATTContext][INFO] Data has been stored in to the variable 'default-action-msg'. Data value: pcb;40
+[14:48:10][WaitUntilKw][INFO] Action was invoked. Elapsed time: 2500 ms
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'to;31'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'and;29'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'jlcpcb;28'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'pcbs;21'
+[14:48:10][WebCrawler][INFO] (module-1) Webcrawler is running now. Start URL: https://jlcpcb.com/
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'from;19'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'for;18'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'time;16'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'now;15'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'in;14'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'the;14'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'quote;13'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'assembly;12'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'flexible;12'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'service;12'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'with;12'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'your;12'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'build;11'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'free;11'
+[14:48:10][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'manufacturing;11'
+[14:48:10][ProcessManager][INFO] PID (24296) removed from file
+[14:48:10][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[14:48:11][WebCrawler][INFO] (module-1) Job finished [elapsed time: 0.741 s]
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-1 ] Content: 'PCB;36'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-2 ] Content: 'to;30'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-3 ] Content: 'and;29'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-4 ] Content: 'JLCPCB;21'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-5 ] Content: 'PCBs;19'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-6 ] Content: 'for;17'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-7 ] Content: 'Now;15'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-8 ] Content: '&;14'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-9 ] Content: 'the;12'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-10 ] Content: 'From;12'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-11 ] Content: '2025;12'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-12 ] Content: 'Quote;11'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-13 ] Content: '-;10'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-14 ] Content: 'Time:;10'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-15 ] Content: 'Flexible;10'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-16 ] Content: 'Build;10'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-17 ] Content: 'your;9'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-18 ] Content: '5;9'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-19 ] Content: 'with;9'
+[14:48:11][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: word-20 ] Content: 'Free;9'
+[14:48:11][AssertEqualsKw][WARNING] Assertion failed. At index 0 value 'pcb;40' is not equal to 'PCB;36'. (Comparison rule: ;|#;12)'
+[14:48:11][TestSuiteKw][ERROR] Test suite 'Testování Web crawleru pro hloubku 0' - Test case 'Test jlcpcb.com s hloubkou 0' failed
+[14:48:11][MessageBuffer][INFO] Message buffer cleared
+[14:48:11][MessageBuffer][INFO] Message buffer cleared
+[14:48:11][TestSuiteKw][INFO] Test case 'Test wokwi.com s hloubkou 1' starts executing now
+[14:48:11][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 70000 ms
+[14:48:13][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app-all.jar https://wokwi.com/ 1 0
+[14:48:13][ProcessManager][INFO] New PID (22588) added to file
+[14:48:14][ProcessManager][INFO] PID (22588) removed from file
+[14:48:14][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
